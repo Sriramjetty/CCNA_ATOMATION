@@ -1,0 +1,7 @@
+<interfaces>
+    <interface>
+        <name>GigabitEthernet0/1</name>
+        <enabled>true</enabled>
+        <mtu>1500</mtu>
+    </interface>
+</interfaces>
